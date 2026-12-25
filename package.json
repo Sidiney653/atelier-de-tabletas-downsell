@@ -1,0 +1,5 @@
+{
+  "name": "atelier-de-tabletas-downsell",
+  "private": true,
+  "scripts": { "build": "node scripts/build.mjs" }
+}
